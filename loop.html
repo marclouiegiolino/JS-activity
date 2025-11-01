@@ -1,0 +1,90 @@
+<html>
+    <head> 
+
+    </head>
+    <body>
+        <h1>Sample for</h1>
+
+        <p id="Sample For Loop"></p>
+
+        <h1>Sample while</h1>
+        <p id="Sample">Sample</p>
+
+        <h1>Sample Do while</h1>
+        <p id="Do"> Sample</p>
+
+        <h1>Continue</h1>
+        <p id="Continue"></p>
+        <p>skip iterarion step when r equals 3.</p>
+
+        <h1>Break</h1>
+        <p id="Break"></p>
+
+        <script>
+            let i = 5;
+
+            for(let i =0; i < 10; i++){
+                
+                
+            
+                
+
+            }
+            document.getElementById("Sample For Loop").innerHTML= i;
+
+    
+            
+
+            let j = 0;
+            let text = " ";
+
+            while(j < 10){
+
+                text +=  "The Number Is " + j + "<br>";
+                j++;
+            }
+            document.getElementById("Sample").innerHTML =text;
+
+            let q = 0;
+            let text1 = " ";
+
+            do{
+                text1 += "The Number Is " + q + "<br>";
+                q++;
+            }while(q<10);
+
+            document.getElementById("Do").innerHTML = text1;
+
+
+            let text2 = " ";
+
+            for(let r = 1; r <10 ;r++){
+                if(r === 3) {continue;}
+                text2 += r*10 + "<br>";
+            }
+
+            document.getElementById("Continue").innerHTML = text2;
+
+            let text3 = " ";
+
+            for(let e = 0; i <10; e++){
+                if(e === 3) {break;}
+
+                text3 += "The Number is " + e + "<br>";
+            }
+
+            document.getElementById("Break").innerHTML = text3;
+
+
+
+
+
+
+
+
+
+        </script>
+
+        
+    </body>
+</html>

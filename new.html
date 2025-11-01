@@ -1,0 +1,155 @@
+<html>
+    <head>
+        <style>
+            *{
+                box-sizing: border-box;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+
+            body{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                height: 100vh;
+                background: skyblue;
+                background-image:url('logo.webp') ;
+                background-size: cover;
+                background-repeat: no-repeat;
+                background-position: center;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+
+            .content{
+                background:rgba(red, green, blue, aqua);
+                padding: 20px 40px;
+                border-radius: 10px;
+                box-shadow: 0 0 10px skyblue;
+            }
+
+            .input-box{
+                position:relative;
+                width: 300px;
+                margin-bottom: 25px;
+               
+            }
+            .input-box input{
+                width: 100%;
+                padding: 13px 40px 13px 13px;
+                font-size: 16px;
+                border: 2px solid blue;
+                border-radius: 6px;
+                outline: none;
+                transition: border-color 0.3s ease;
+                background: white;
+                text-align: center;
+            }
+            .input-box label{
+                position: absolute;
+                left: 50%;
+                top: 50%;
+                transform: translate(-50% , -50%);
+                pointer-events: none;
+                font-size: 16px;
+                background:white;
+                padding: 0 5px;
+                transition: transform 0.3s ease , color 0.3s ease , font size 0.3s ease;
+            }
+
+            .input-box input:focus + label, .input-box input:not(:placeholder-shown)+label{
+                transform: translate(-50%, -170%);
+                font-size: 18px;
+                color: black;
+            }
+            .input-box input:focus{
+                border-color: aliceblue;
+            }
+           
+            
+            .toggle-password{
+                position: absolute;
+                right: 10px;
+                top: 50%;
+                transform: translateY(-50%);
+                cursor: pointer;
+                font-size: 14px;
+                background: none;
+                border:none;
+                color: blue;
+                user-select: none;
+            }
+
+            .toggle-password:hover{
+                color: darkblue;
+            }
+
+           
+        </style>
+
+    </head>
+    <body bgcolor="#87ceeb" style= " font-family:sans-serif" >
+
+        <div class="content">
+            <h2 style="color: blue;">WELCOME TO WEBSITE</h2>
+            <p style="text-align: center; color:blue;">This is for practice only</p>
+
+        </div>
+
+        <div class="input-box">
+            
+            <input type="text" id="first" required placeholder=" ">
+            <label for="First">First Name</label>
+            
+        </div>
+
+        <div class="input-box">
+
+            <input type="text" id="middle" required placeholder=" ">
+            <label for="Middle">Middle Name</label>
+        </div>
+
+        <div class="input-box">
+            <input type="text" id="last" required placeholder=" ">
+            <label for="Last">Last Name</label>
+            
+        </div>
+
+        <div class="input-box">
+            <input type="text" id="User" placeholder=" " style="text-align: center;">
+            <label for="user">UserName</label>
+        </div>
+
+        <div class="input-box">
+            <input type="password" id="password" placeholder=" ">
+            <label for="password">Password</label>
+            <button type="button" class="toggle-password" onclick="togglePassword()">Show</button>
+        </div>
+        <button type="button" class="submit" onclick="submit()">Submit</button>
+
+        <script>
+            function togglePassword(){
+                const passwordInput = document.getElementById("password");
+                const toggleBtn = document.querySelector(".toggle-password");
+
+                if(passwordInput.type === "password"){
+                    passwordInput.type = "text";
+                    toggleBtn.textContent =" Show";
+                }else{
+                    passwordInput.type ="password";
+                    toggleBtn.textContent ="Hide";
+                }
+
+                function submit(){
+                    let firstName = document.getElementById("first");
+                    let middle = document.getElementById("middle");
+                    let last = document.getElementById("last");
+
+                    Element.innerHtml = "Submit Success!";
+
+                }
+            }
+        </script>
+
+        
+    </body>
+</html>

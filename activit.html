@@ -1,0 +1,69 @@
+<html>
+    <head>
+
+    </head>
+    <body>
+        <h1>Number 1</h1>
+        <p id="For"></p>
+        <p id="sum"></p>
+
+        <h1> Number 2</h1>
+        <p id="While"></p>
+        <p id="sum1"></p>
+
+        <h1>Number 3</h1>
+        <p id="DoWhile"></p>
+        <p id="sum2"></p>
+
+
+        <script>
+            let output = " ";
+            let sum = 0 ;
+
+            for(let i = 10; i >=1 ; i-- )
+        {
+            output += i + "<br>";
+            sum += i;
+        }
+
+        document.getElementById("For").innerHTML = output;
+        document.getElementById("sum").innerHTML = "The Sum Of All Loop Is: " + sum;
+
+        let output1 = " ";
+        let sum1 = 0;
+
+       for(let j = 1 ; j <= 10; j++){
+        if(j === 5){
+            break;
+        }
+        
+        output1 += "Number of Break : " + j + "<br>";
+        sum1 += j;
+
+       }
+
+       document.getElementById("While").innerHTML = output1;
+       document.getElementById("sum1").innerHTML = "The Sum is: " + sum1;
+
+
+       let output2 = " ";
+       let sum2 = 0 ;
+
+       for(let l = 1; l <= 10; l++ ){
+        if(l === 5){
+            continue;
+
+        }
+
+        sum2 += l;
+        output2 += "Numbers: " + l + "<br>";
+       }
+
+       document.getElementById("DoWhile").innerHTML = output2;
+       document.getElementById("sum2").innerHTML = "The Sum Of Continue is : " + sum2;
+       
+
+        </script>
+        
+    </body>
+</html>
